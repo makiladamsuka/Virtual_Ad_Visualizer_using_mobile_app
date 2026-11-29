@@ -4,3 +4,5 @@ __pycache__/
 .idea/
 anchor_data/
 pinned_ad_position.json
+.venv/
+venv/
